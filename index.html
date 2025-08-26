@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>code Editor</title>
+</head>
+<body>
+    <div class="container">
+        <!-- left -->
+        <div class="left">
+            <label for="">Html</label>
+            <textarea name="" id="html-code" onkeyup="run()"></textarea>
+
+            <label for="">css</label>
+            <textarea name="" id="css-code" onkeyup="run()"></textarea>
+
+            <label for="">js</label>
+            <textarea name="" id="js-code" onkeyup="run()"></textarea>
+
+        </div>
+        <!-- right -->
+         <div class="right">
+            <label for="">output</label>
+            <iframe src="" id="output" frameborder="0"></iframe>
+         </div>
+    </div>
+    
+    <script src="./app.js"></script>
+</body>
+</html>
